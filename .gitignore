@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+models/*
+!models/.gitkeep
+vector_db/*
+!vector_db/.gitkeep
+results/figures/*.png
+.DS_Store
